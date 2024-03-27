@@ -6,7 +6,7 @@
 /*   By: tchartre <tchartre@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2024/02/12 09:30:17 by tchartre          #+#    #+#             */
-/*   Updated: 2024/03/20 10:17:33 by tchartre         ###   ########.fr       */
+/*   Updated: 2024/03/27 10:01:30 by tchartre         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -26,6 +26,9 @@ typedef struct s_struct_list
 }	t_struct_list;
 
 void	free_list(t_struct_list *m);
+void	ft_bruteforce(t_struct_list *m);
+void	define_index(t_struct_list *m);
+void	sort_list(t_struct_list *m);
 
 void	sa(t_struct_list *m);
 void	sb(t_struct_list *m);
