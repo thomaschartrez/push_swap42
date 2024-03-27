@@ -6,7 +6,7 @@
 /*   By: tchartre <tchartre@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2024/03/27 10:23:17 by tchartre          #+#    #+#             */
-/*   Updated: 2024/03/27 10:32:52 by tchartre         ###   ########.fr       */
+/*   Updated: 2024/03/27 11:37:02 by tchartre         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -89,6 +89,7 @@ void	sort_list(t_struct_list *m)
 {
 	int	max;
 
+	m->pile_a = m->temp_pile_a;
 	max = get_max(m);
 	sort2(max, m, -1);
 	while (ft_lstsize(m->pile_b) > 0)

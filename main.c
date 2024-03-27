@@ -6,12 +6,11 @@
 /*   By: tchartre <tchartre@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2024/02/12 09:30:02 by tchartre          #+#    #+#             */
-/*   Updated: 2024/03/27 10:27:07 by tchartre         ###   ########.fr       */
+/*   Updated: 2024/03/27 11:36:46 by tchartre         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "push_swap.h"
-
 
 static int	check_if_sort(t_struct_list *m)
 {
@@ -119,26 +118,6 @@ static t_list	*transform_in_list(int argc, char **argv, t_struct_list *m)
 	return (m->pile_a);
 }
 
-// void	aff_l(t_struct_list *m)
-// {
-// 	t_list	*temp;
-
-// 	temp = m->pile_a;
-// 	ft_printf("pile_a: \n");
-// 	while (temp != NULL)
-// 	{
-// 		ft_printf("%d |", temp->content);
-// 		temp = temp->next;
-// 	}
-// 	temp = m->pile_b;
-// 	ft_printf("\npile_b: \n");
-// 	while (temp != NULL)
-// 	{
-// 		ft_printf("%d |", temp->content);
-// 		temp = temp->next;
-// 	}
-// }
-
 int	main(int argc, char **argv)
 {
 	t_struct_list	*m;
@@ -159,15 +138,9 @@ int	main(int argc, char **argv)
 	check_if_sort(m);
 	define_index(m);
 	if (ft_lstsize(m->pile_a) < 6)
-	{
-		m->pile_a = m->temp_pile_a;
 		ft_bruteforce(m);
-	}
 	else
-	{
-		m->pile_a = m->temp_pile_a;
 		sort_list(m);
-	}
 	free_list(m);
 	return (0);
 }

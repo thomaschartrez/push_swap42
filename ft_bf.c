@@ -6,7 +6,7 @@
 /*   By: tchartre <tchartre@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2024/03/27 10:23:35 by tchartre          #+#    #+#             */
-/*   Updated: 2024/03/27 10:27:26 by tchartre         ###   ########.fr       */
+/*   Updated: 2024/03/27 11:36:38 by tchartre         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -65,6 +65,7 @@ void	ft_bruteforce(t_struct_list *m)
 {
 	int	size;
 
+	m->pile_a = m->temp_pile_a;
 	size = ft_lstsize(m->pile_a);
 	m->pile_a = m->temp_pile_a;
 	if (size < 2)
