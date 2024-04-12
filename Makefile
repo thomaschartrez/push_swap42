@@ -12,7 +12,8 @@ SRC =  main.c\
 		ft_rotate.c\
 		ft_reverse_rotate.c\
 		ft_sort.c\
-		ft_bf.c
+		ft_bf.c\
+		gest_int.c
 
 BII = printf/libftprintf.a
 
