@@ -12,7 +12,7 @@
 
 #include "push_swap.h"
 
-static void	ft_test_int_part2(int i, t_structlist *m, int temp, char *argv)
+static void	ft_test_int_part2(int i, t_struct_list *m, int temp, char *argv)
 {
 	if (temp < 0)
 		temp = -temp;
@@ -29,7 +29,7 @@ static void	ft_test_int_part2(int i, t_structlist *m, int temp, char *argv)
 	}
 }
 
-int	ft_test_int(t_structlist *m, char *argv)
+int	ft_test_int(t_struct_list *m, char *argv)
 {
 	int	i;
 	int	temp;
